@@ -20,17 +20,17 @@
 ### 1. 空白描述
 - **問題**：340筆欄位缺少說明
 - **範例**：
-  ![error](image-1.png)
+  ![error](images/image-1.png)
 
 ### 2. 描述不明確或包含亂碼
 - **問題**：描述內容不清楚或含有亂碼
 - **範例**：
-  ![error](image.png)
+  ![error](images/image.png)
 
 ### 3. 字段描述與字段名稱相同
 - **問題**：描述內容與欄位名稱重複，無法提供額外資訊
 - **範例**：
-  ![error](image-2.png)
+  ![error](images/image-2.png)
 
 ### 4. 字段描述無法清楚表達資料內容涵義
 **問題範例**：
@@ -39,12 +39,12 @@
 - `99表示完全隶属` → 完全隸屬？隸屬誰？
 - `0-OTA 1-FTP` → 什麼是OTA？什麼是FTP？
 
-![error](image-3.png)
+![error](images/image-3.png)
 
 ### 5. 英文欄位名稱直譯為中文
 - **問題**：直接將英文欄位名稱翻譯成中文作為說明
 - **範例**：
-  ![error](image-4.png)
+  ![error](images/image-4.png)
 
 
 ## 理想的資料表欄位說明範例

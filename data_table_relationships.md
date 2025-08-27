@@ -16,7 +16,7 @@
 ## 範例：
 > 清楚表達各個資料表是如何串接，例如A table的哪個欄位跟B table的哪個欄位串接，並且切分不同Domain劃分不同的資料領域，例如：Car, FOTA, GPRS, Tracker...
 ### 1. Example for Grouping Domain：
-![example](image-6.png)
+![example](images/image-6.png)
 ### 2. Example for Relationship of tables：
-![example](image-5.png)
+![example](images/image-5.png)
 圖片範例參考：https://larablog.abokuo.com/blog/database-tables-of-larablog
